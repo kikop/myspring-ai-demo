@@ -33,7 +33,7 @@ public class MyCustomDataIntegrationDemo {
 
         List<PhoneData> myphoneDataList = new ArrayList<>();
         // 25行
-        for (int i = 0; i < 78; i++) {
+        for (int i = 0; i < 26; i++) {
             PhoneData currentPhoneData = new PhoneData(String.format("张三%d", i + 1), "北京市朝阳区", false);
             myphoneDataList.add(currentPhoneData);
         }
